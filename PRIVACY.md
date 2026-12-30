@@ -4,28 +4,20 @@ Instagram Controls. Last updated / Atualizado em: 2026-12-30.
 
 ## English
 
-**On instagram.com** the extension finds videos and some buttons on the page to add its controls. It does not collect, store or send your Instagram content, account, messages or browsing history.
+Instagram Controls collects no data about you or your use of Instagram, and has no analytics, ads or tracking.
 
-**Stored only on your device:** your volume, mute, speed and "keep controls visible" choices, and an unsent feedback draft.
+The only thing it ever sends is the feedback message you type, with the extension version, and only when you press Send. It reaches the developer through [Web3Forms](https://web3forms.com/privacy), which receives your IP address, as with any web request. It is used only to read your feedback.
 
-**Sent only when you press Send in the feedback form:** your message, your email address if you chose to type it, the extension version and your browser language. It is delivered by [Web3Forms](https://web3forms.com/privacy) to the developer's email and used only to read and answer your feedback. As with any web request, that service also receives your IP address.
+Your settings and any unsent message stay on your device.
 
-**Donations:** the Pix code and QR code are generated on your device. The payment happens in your bank's app, and the extension receives no information about it.
-
-No analytics, no advertising, no tracking, and no data is sold or shared for any other purpose.
-
-**Contact and deletion requests:** fpdevbr@gmail.com
+Contact and deletion requests: fpdevbr@gmail.com
 
 ## Português
 
-**No instagram.com** a extensão localiza os vídeos e alguns botões da página para adicionar os controles. Ela não coleta, não armazena e não envia seu conteúdo, conta, mensagens ou histórico do Instagram.
+O Instagram Controls não coleta dados sobre você nem sobre o seu uso do Instagram e não tem análise de uso, anúncios nem rastreamento.
 
-**Armazenado somente no seu dispositivo:** suas escolhas de volume, som, velocidade e "manter os controles visíveis", e um rascunho de feedback não enviado.
+A única coisa que ele envia é a mensagem de feedback que você digita, com a versão da extensão, e somente quando você clica em Enviar. Ela chega ao desenvolvedor pelo [Web3Forms](https://web3forms.com/privacy), que recebe o seu endereço IP, como em qualquer acesso pela internet. Ela é usada apenas para ler o seu feedback.
 
-**Enviado somente quando você clica em Enviar no formulário de feedback:** sua mensagem, seu e-mail caso você o digite, a versão da extensão e o idioma do navegador. O envio é feito pelo [Web3Forms](https://web3forms.com/privacy) para o e-mail do desenvolvedor, e os dados são usados apenas para ler e responder o feedback. Como em qualquer acesso pela internet, esse serviço também recebe o seu endereço IP.
+Suas preferências e mensagens não enviadas ficam somente no seu dispositivo.
 
-**Doações:** o código Pix e o QR code são gerados no seu dispositivo. O pagamento acontece no aplicativo do seu banco, e a extensão não recebe nenhuma informação sobre ele.
-
-Não há análise de uso, publicidade nem rastreamento, e nenhum dado é vendido ou compartilhado para outra finalidade.
-
-**Contato e pedidos de exclusão:** fpdevbr@gmail.com
+Contato e pedidos de exclusão: fpdevbr@gmail.com

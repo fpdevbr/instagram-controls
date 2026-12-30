@@ -21,8 +21,7 @@
   "back": { "message": "Back" },
   "messageLabel": { "message": "Your feedback" },
   "messagePlaceholder": { "message": "What works, what breaks, what you would like" },
-  "replyLabel": { "message": "Your email (optional)" },
-  "replyPlaceholder": { "message": "Your email, if you want a reply" },
+  "feedbackNote": { "message": "Only your message is sent. For a reply, email fpdevbr@gmail.com." },
   "send": { "message": "Send" },
 
   "pixIncomplete": { "message": "The Pix code looks incomplete." },

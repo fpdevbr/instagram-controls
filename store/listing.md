@@ -47,7 +47,7 @@ Add seek, volume and playback speed controls to videos on instagram.com. The too
 
 ## Data usage
 
-- Collected: personal communications (the feedback message the user types) and personally identifiable information (the email address, only if the user types it).
+- Collected: personal communications only (the feedback message the user types).
 - Not sold, not used for unrelated purposes, not used for creditworthiness or lending.
 
 ## Fields

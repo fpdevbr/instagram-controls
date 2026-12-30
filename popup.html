@@ -40,14 +40,15 @@
       appearance: none; width: 16px; height: 16px; margin-top: -5px; border-radius: 50%; background: #fff;
     }
     #hint { margin: 8px 0 0; font-size: 12px; }
+    #note { margin: 8px 0 0; font-size: 12px; user-select: text; }
     #status, #sent { min-height: 18px; margin: 10px 0 0; font-size: 12px; }
     .back { display: block; margin-bottom: 8px; padding: 4px 0; border: 0; background: none; color: #a8a8a8; font: inherit; cursor: pointer; }
-    textarea, input[type="email"] {
+    textarea {
       display: block; box-sizing: border-box; width: 100%; margin-top: 8px; padding: 10px; border: 1px solid #555;
       border-radius: 10px; background: #1a1a1a; color: #fff; font: inherit; outline: none;
     }
     textarea { height: 140px; resize: none; }
-    textarea:focus, input[type="email"]:focus { border-color: #d62976; }
+    textarea:focus { border-color: #d62976; }
     [hidden] { display: none !important; }
   </style>
 </head>
@@ -71,9 +72,9 @@
     <button class="back" type="button">&larr; <span data-i18n="back">Back</span></button>
     <form id="form">
       <textarea id="message" required maxlength="3000" data-i18n-placeholder="messagePlaceholder" data-i18n-aria-label="messageLabel"></textarea>
-      <input id="reply" type="email" data-i18n-placeholder="replyPlaceholder" data-i18n-aria-label="replyLabel">
       <button id="send" class="action primary" type="submit" data-i18n="send">Send</button>
     </form>
+    <p id="note" data-i18n="feedbackNote">Only your message is sent. For a reply, email fpdevbr@gmail.com.</p>
     <p id="sent" role="status"></p>
   </section>
 

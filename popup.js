@@ -115,7 +115,7 @@ for (const back of document.querySelectorAll('.back')) {
   back.addEventListener('click', () => show('home'));
 }
 
-const [form, message, reply, send, sent] = ['form', 'message', 'reply', 'send', 'sent'].map($);
+const [form, message, send, sent] = ['form', 'message', 'send', 'sent'].map($);
 const feedbackKey = (config.feedbackKey || '').trim();
 
 $('feedback').addEventListener('click', () => {
@@ -142,8 +142,6 @@ form.addEventListener('submit', async (event) => {
         subject: 'Instagram Controls feedback',
         from_name: 'Instagram Controls',
         message: message.value.trim(),
-        ...(reply.value && { email: reply.value }),
-        language: chrome.i18n.getUILanguage(),
         version: globalThis.chrome?.runtime?.getManifest?.().version,
       }),
     });

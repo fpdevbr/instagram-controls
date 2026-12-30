@@ -25,7 +25,7 @@ The QR code is drawn by [qrcode-generator](https://github.com/kazuhikoarase/qrco
 
 ## Feedback
 
-**Send feedback** opens a form inside the popup. It is delivered by [Web3Forms](https://web3forms.com) to the email registered for `feedbackKey` in `donate-config.js`. You can also write to fpdevbr@gmail.com.
+**Send feedback** opens a form inside the popup. Only the message and the extension version are sent, by [Web3Forms](https://web3forms.com) to the email registered for `feedbackKey` in `donate-config.js`. See the [privacy policy](PRIVACY.md). You can also write to fpdevbr@gmail.com.
 
 ## Install in Brave
 
