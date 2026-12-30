@@ -40,3 +40,7 @@ After editing the code, click the reload icon on the extension card, then reload
 
 - Videos narrower than 200px (thumbnails, small previews) get no bar.
 - The extension requests the `storage` permission and access to `api.web3forms.com`. The controls make no network requests. The popup contacts Web3Forms only when you send feedback.
+
+## License
+
+[MIT](LICENSE). The bundled QR code library in `vendor/` keeps its own MIT notice.
