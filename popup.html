@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Instagram Controls</title>
+  <style>
+    html { background: #262626; }
+    body {
+      width: 260px; margin: 0 auto; padding: 16px; background: #262626; color: #f5f5f5;
+      font: 13px/1.4 -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center;
+    }
+    header { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 15px; font-weight: 600; }
+    header img { width: 28px; height: 28px; }
+    .tagline { display: block; margin-top: 4px; font-size: 11px; color: #a8a8a8; text-decoration: none; }
+    .tagline:hover, .tagline:focus-visible { color: #fff; text-decoration: underline; }
+    p { margin: 10px 0 14px; color: #a8a8a8; }
+    .action {
+      display: block; box-sizing: border-box; width: 100%; margin-top: 8px; padding: 10px; border: 0;
+      border-radius: 10px; color: #fff; font: inherit; font-weight: 600; cursor: pointer;
+    }
+    .primary, #pix { background: linear-gradient(45deg, #fa7e1e, #d62976, #962fbf); }
+    #feedback { background: none; box-shadow: inset 0 0 0 1px #555; }
+    .action:hover { filter: brightness(1.12); }
+    .action:disabled { opacity: .45; cursor: default; filter: none; }
+    #qr { display: block; width: 180px; height: 180px; margin: 0 auto; border-radius: 10px; }
+    #picker { margin-bottom: 10px; }
+    .amount { display: flex; align-items: baseline; justify-content: center; gap: 4px; font-size: 18px; font-weight: 600; }
+    #value {
+      width: 6ch; padding: 0 2px; border: 0; border-bottom: 2px solid #555; background: none; color: #fff;
+      font: inherit; font-size: 28px; text-align: center; outline: none;
+    }
+    #value:focus { border-bottom-color: #d62976; }
+    #value[aria-invalid="true"] { border-bottom-color: #ed4956; }
+    #slider { appearance: none; width: 100%; height: 20px; margin: 8px 0 0; background: none; cursor: pointer; }
+    #slider::-webkit-slider-runnable-track {
+      height: 6px; border-radius: 3px;
+      background: linear-gradient(to right, #d62976 var(--fill, 0%), #444 var(--fill, 0%));
+    }
+    #slider::-webkit-slider-thumb {
+      appearance: none; width: 16px; height: 16px; margin-top: -5px; border-radius: 50%; background: #fff;
+    }
+    #hint { margin: 8px 0 0; font-size: 12px; }
+    #status, #sent { min-height: 18px; margin: 10px 0 0; font-size: 12px; }
+    .back { display: block; margin-bottom: 8px; padding: 4px 0; border: 0; background: none; color: #a8a8a8; font: inherit; cursor: pointer; }
+    textarea, input[type="email"] {
+      display: block; box-sizing: border-box; width: 100%; margin-top: 8px; padding: 10px; border: 1px solid #555;
+      border-radius: 10px; background: #1a1a1a; color: #fff; font: inherit; outline: none;
+    }
+    textarea { height: 140px; resize: none; }
+    textarea:focus, input[type="email"]:focus { border-color: #d62976; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main id="home">
+    <header><img src="icons/icon48.png" alt="">Instagram Controls</header>
+    <a class="tagline" data-i18n="tagline" href="https://github.com/fpdevbr" target="_blank" rel="noopener noreferrer">Fábio Pontes - Brazilian Developer</a>
+    <p data-i18n="supportText">If this extension is useful to you, you can support it.</p>
+    <div id="picker" hidden>
+      <label class="amount">R$ <input id="value" type="text" inputmode="decimal" maxlength="9" autocomplete="off" data-i18n-aria-label="amountLabel"></label>
+      <input id="slider" type="range" min="1" max="100" step="1" data-i18n-aria-label="sliderLabel">
+    </div>
+    <img id="qr" data-i18n-alt="qrAlt" hidden>
+    <p id="hint" hidden></p>
+    <button id="pix" class="action" type="button" disabled data-i18n="copyPix">Copy Pix code</button>
+    <button id="feedback" class="action" type="button" data-i18n="sendFeedback">Send feedback</button>
+    <p id="status" role="status"></p>
+  </main>
+
+  <section id="feedback-view" hidden>
+    <button class="back" type="button">&larr; <span data-i18n="back">Back</span></button>
+    <form id="form">
+      <textarea id="message" required maxlength="3000" data-i18n-placeholder="messagePlaceholder" data-i18n-aria-label="messageLabel"></textarea>
+      <input id="reply" type="email" data-i18n-placeholder="replyPlaceholder" data-i18n-aria-label="replyLabel">
+      <button id="send" class="action primary" type="submit" data-i18n="send">Send</button>
+    </form>
+    <p id="sent" role="status"></p>
+  </section>
+
+  <script src="vendor/qrcode.js"></script>
+  <script src="donate-config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+window.DONATE = {
+  pixCode: '00020126580014BR.GOV.BCB.PIX013658a40afe-d48a-4829-a8c2-74b8c985862f5204000053039865802BR5925Fabio Pontes Brasil de Al6009SAO PAULO621405109NLhnUP6Oe63041DFE',
+  defaultAmount: 5,
+  sliderMax: 100,
+  feedbackKey: '4ebfd64e-e0cb-417f-8816-0fe91cb463a7',
+};
